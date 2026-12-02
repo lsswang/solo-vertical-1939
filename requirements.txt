@@ -1,0 +1,7 @@
+# 本服务仅使用 Python 3.11 标准库（dataclasses / datetime / hmac / http.server /
+# unittest / json / pathlib），无任何第三方依赖。
+#
+# 运行验收：  python3 check.py
+# 运行测试：  python3 -m unittest discover -s tests -v
+# 工况演示：  python3 demo.py
+# 启动服务：  python3 -m teaching_chain.cli serve --port 8000

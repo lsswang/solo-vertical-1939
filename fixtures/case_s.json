@@ -1,0 +1,172 @@
+{
+  "schema": "teaching-chain.case-bundle/1",
+  "case": {
+    "case_id": "S",
+    "title": "教学链协会·跨案导入演示案 S（二期实训装备整改）",
+    "owner_name": "恒信职业学院",
+    "contractor_id": "C-S",
+    "contractor_name": "中砺实训装备承建商",
+    "opened_at": "2024-06-03T09:00:00",
+    "status": "open",
+    "reviewers": [
+      {
+        "reviewer_id": "S-DING",
+        "name": "丁",
+        "seat_index": 0,
+        "designated_at": "2024-06-03T09:05:00",
+        "active": true,
+        "title": "复核人"
+      },
+      {
+        "reviewer_id": "S-WU",
+        "name": "戊",
+        "seat_index": 1,
+        "designated_at": "2024-06-03T09:05:00",
+        "active": true,
+        "title": "复核人"
+      },
+      {
+        "reviewer_id": "S-JI",
+        "name": "己",
+        "seat_index": 2,
+        "designated_at": "2024-06-03T09:05:00",
+        "active": true,
+        "title": "复核人"
+      }
+    ],
+    "windows": [
+      {
+        "version": 1,
+        "start": "2024-06-10",
+        "end": "2024-07-20",
+        "issued_at": "2024-06-10T09:00:00",
+        "note": "S案官方验收期"
+      }
+    ],
+    "batches": [
+      {
+        "batch_id": "RB-S1",
+        "name": "S案第1整改批（工位安全防护整改）",
+        "rectified_at": "2024-07-01",
+        "note": "丁、戊实际审过并通过"
+      }
+    ],
+    "declarations": [
+      {
+        "revision_id": "DR-S-DING-001",
+        "case_id": "S",
+        "reviewer_id": "S-DING",
+        "rev_no": 1,
+        "seq": 1,
+        "served_at": "2024-06-05T10:00:00",
+        "amendment_note": "开案申报",
+        "records": [
+          {
+            "record_id": "E-S-DING-1",
+            "employer_id": "C-S",
+            "employer_name": "中砺实训装备承建商",
+            "project_id": "S",
+            "project_name": "二期实训装备整改",
+            "start": "2023-09-01",
+            "end": "2024-01-31",
+            "note": "验收期之前的受雇，不相交"
+          },
+          {
+            "record_id": "E-S-DING-2",
+            "employer_id": "C-OTHER-X",
+            "employer_name": "远航跨项目人力公司（其他项目标记 SEC-OTHER-S-7Q）",
+            "project_id": "P-OTHER-7",
+            "project_name": "其他项目·南方连锁实训营",
+            "start": "2024-02-01",
+            "end": "2024-08-31",
+            "note": "与验收期相交但雇主不是S案承包商，不触发回避；属其他项目受雇细节"
+          }
+        ]
+      },
+      {
+        "revision_id": "DR-S-WU-001",
+        "case_id": "S",
+        "reviewer_id": "S-WU",
+        "rev_no": 1,
+        "seq": 2,
+        "served_at": "2024-06-05T10:05:00",
+        "amendment_note": "开案申报",
+        "records": [
+          {
+            "record_id": "E-S-WU-1",
+            "employer_id": "C-S",
+            "employer_name": "中砺实训装备承建商",
+            "project_id": "S",
+            "project_name": "二期实训装备整改",
+            "start": "2022-03-01",
+            "end": "2023-12-31",
+            "note": "验收期之前的受雇，不相交"
+          }
+        ]
+      },
+      {
+        "revision_id": "DR-S-JI-001",
+        "case_id": "S",
+        "reviewer_id": "S-JI",
+        "rev_no": 1,
+        "seq": 3,
+        "served_at": "2024-06-05T10:10:00",
+        "amendment_note": "开案申报（己未审本批）",
+        "records": [
+          {
+            "record_id": "E-S-JI-1",
+            "employer_id": "C-S",
+            "employer_name": "中砺实训装备承建商",
+            "project_id": "S",
+            "project_name": "二期实训装备整改",
+            "start": "2021-05-01",
+            "end": "2022-08-31",
+            "note": "历史受雇"
+          }
+        ]
+      }
+    ],
+    "witnesses": [
+      {
+        "witness_id": "W-S-DING",
+        "case_id": "S",
+        "reviewer_id": "S-DING",
+        "batch_id": "RB-S1",
+        "result": "pass",
+        "reviewed_at": "2024-07-05",
+        "signed_at": "2024-07-05T16:20:00",
+        "signature_id": "SIG-S-DING-RBS1-77",
+        "state": "effective"
+      },
+      {
+        "witness_id": "W-S-WU",
+        "case_id": "S",
+        "reviewer_id": "S-WU",
+        "batch_id": "RB-S1",
+        "result": "pass",
+        "reviewed_at": "2024-07-06",
+        "signed_at": "2024-07-06T10:05:00",
+        "signature_id": "SIG-S-WU-RBS1-88",
+        "state": "effective"
+      }
+    ],
+    "payment_office": {
+      "case_id": "S",
+      "deposit_cap": 6,
+      "already_offset": 1,
+      "receipts": [
+        {
+          "receipt_id": "WR-S1",
+          "source_batch_id": "RB-S1",
+          "warehouse_batch_no": "WH3-DC-BATCH-20240708-S1",
+          "warehouse": "三方仓·临港交割仓",
+          "delivered_at": "2024-07-08",
+          "received_qty": 6,
+          "qualified_qty": 5,
+          "doc_no": "WH3-DC-20240708-S1"
+        }
+      ]
+    },
+    "seat_changes": []
+  }
+}

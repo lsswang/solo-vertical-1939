@@ -1,0 +1,11 @@
+[project]
+name = "teaching-chain-countersign"
+version = "1.0.0"
+description = "教学链协会整改保证金会签服务（零第三方依赖，Python 3.11+）"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
